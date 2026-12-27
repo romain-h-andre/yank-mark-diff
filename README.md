@@ -1,0 +1,1 @@
+Neovim Lua helper that queries a SQLite bookmark database, prints a unified diff respecting NO_COLOR, and sets a yank highlight timer.
